@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="MiniTassaruf.Core/MiniTassaruf.Core.vbproj" Id="c42869df-39b0-47c1-840e-a46352eed1aa" />
+  <Project Path="MiniTassaruf.Data/MiniTassaruf.Data.vbproj" Id="ae036860-83a8-41a8-8fdc-35bacc4507f1" />
+  <Project Path="MiniTassaruf/MiniTassaruf.vbproj" Id="abfe2235-3ebd-41bd-8c56-11b48aa8fc70" />
+  <Project Path="TassarufAI.ConfigTool/TassarufAI.ConfigTool.vbproj" Id="a1d7bd38-a8a5-4825-be70-ca3e3260052b" />
+  <Project Path="TassarufAI.Production/TassarufAI.Production.vbproj" Id="6eb579a2-4522-4fd7-99bb-8cde95619cae" />
+  <Project Path="TassarufAI/TassarufAI.vbproj" />
+</Solution>
