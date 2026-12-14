@@ -1,0 +1,71 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- ===== Brand Colors ===== -->
+    <SolidColorBrush x:Key="PrimaryBlue" Color="#0B7285"/>
+    <SolidColorBrush x:Key="PrimaryBlueLight" Color="#1FB6C9"/>
+    <SolidColorBrush x:Key="PrimaryBlueGlow" Color="#E8F8FA"/>
+
+    <!-- IMPORTANT: Add Color resources for gradients and glow -->
+    <Color x:Key="PrimaryBlueColor">#0B7285</Color>
+    <Color x:Key="PrimaryBlueLightColor">#1FB6C9</Color>
+    <Color x:Key="AccentPurpleColor">#7C6BC4</Color>
+    <Color x:Key="AccentTealColor">#12B886</Color>
+    <Color x:Key="AccentOrangeColor">#C9A227</Color>
+    
+    <!-- ===== Surface & Background ===== -->
+    <SolidColorBrush x:Key="SurfaceColor" Color="#F0F8FA"/>
+    <SolidColorBrush x:Key="CardBackground" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="CardBorder" Color="#D4ECF0"/>
+    <SolidColorBrush x:Key="RootBorderStroke" Color="#C5E3E8"/>
+    <!-- ===== Right Panel Gradient - Using Color resources ===== -->
+    <LinearGradientBrush x:Key="RightPanelGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="{StaticResource PrimaryBlueColor}" Offset="0"/>
+        <GradientStop Color="{StaticResource PrimaryBlueLightColor}" Offset="0.4"/>
+        <GradientStop Color="{StaticResource AccentPurpleColor}" Offset="0.7"/>
+        <GradientStop Color="{StaticResource AccentTealColor}" Offset="1"/>
+    </LinearGradientBrush>
+    <!-- ===== Text Colors - High Contrast for Light Theme ===== -->
+    <SolidColorBrush x:Key="TextPrimary" Color="#0B2D3A"/>
+    <SolidColorBrush x:Key="TextSecondary" Color="#2D6B7A"/>
+    <SolidColorBrush x:Key="TextTertiary" Color="#5A8A9A"/>
+    <SolidColorBrush x:Key="PlaceholderColor" Color="#8AAFC0"/>
+
+    <!-- IMPORTANT: Your XAML uses "DarkText" and "GrayText" -->
+    <SolidColorBrush x:Key="DarkText" Color="#0B2D3A"/>
+    <SolidColorBrush x:Key="GrayText" Color="#2D6B7A"/>
+
+    <!-- ===== Status Colors ===== -->
+    <SolidColorBrush x:Key="OnlineGreen" Color="#22C55E"/>
+
+    <!-- ===== Accent Colors ===== -->
+    <SolidColorBrush x:Key="AccentBlueBg" Color="#E8F8FA"/>
+    <SolidColorBrush x:Key="AccentBlue" Color="#0B7285"/>
+    <SolidColorBrush x:Key="AccentPurpleBg" Color="#F0ECF9"/>
+    <SolidColorBrush x:Key="AccentPurple" Color="#7C6BC4"/>
+    <SolidColorBrush x:Key="AccentTealBg" Color="#E0F5F2"/>
+    <SolidColorBrush x:Key="AccentTeal" Color="#12B886"/>
+    <SolidColorBrush x:Key="AccentOrangeBg" Color="#FEF5E8"/>
+    <SolidColorBrush x:Key="AccentOrange" Color="#C9A227"/>
+
+    <!-- ===== Chat Bubbles - CRITICAL for your code ===== -->
+    <SolidColorBrush x:Key="ChatBubbleAIBackground" Color="#F0F8FA"/>
+    <SolidColorBrush x:Key="ChatBubbleAIText" Color="#0B2D3A"/>
+    <SolidColorBrush x:Key="ChatBubbleUserText" Color="#FFFFFF"/>
+
+    <!-- ===== Artistic Gradients ===== -->
+    <LinearGradientBrush x:Key="WindowBackgroundGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#F0F8FA" Offset="0"/>
+        <GradientStop Color="#FFFFFF" Offset="0.4"/>
+        <GradientStop Color="#F8FBFD" Offset="0.7"/>
+        <GradientStop Color="#F0F6F8" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="LeftPanelGradient" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#D4ECF0" Offset="0"/>
+        <GradientStop Color="#E4F2F5" Offset="0.3"/>
+        <GradientStop Color="#EEF6F8" Offset="0.6"/>
+        <GradientStop Color="#F0F8FA" Offset="1"/>
+    </LinearGradientBrush>
+
+</ResourceDictionary>
